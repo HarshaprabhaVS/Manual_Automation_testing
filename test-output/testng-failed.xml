@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="TestClasses.LoginDisplayTest">
+        <methods>
+          <include name="loginApplication"/>
+          <include name="openBrowser"/>
+        </methods>
+      </class> <!-- TestClasses.LoginDisplayTest -->
+      <class name="TestClasses.LoginTest">
+        <methods>
+          <include name="verifyLoginPage"/>
+        </methods>
+      </class> <!-- TestClasses.LoginTest -->
+      <class name="TestClasses.HomeTest">
+        <methods>
+          <include name="verifyUrlContainsHttps"/>
+          <include name="verifyImageandLinks"/>
+        </methods>
+      </class> <!-- TestClasses.HomeTest -->
+      <class name="TestClasses.CartTest">
+        <methods>
+          <include name="AddtoCart"/>
+        </methods>
+      </class> <!-- TestClasses.CartTest -->
+      <class name="TestClasses.CartValidationTest">
+        <methods>
+          <include name="cartitems"/>
+        </methods>
+      </class> <!-- TestClasses.CartValidationTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

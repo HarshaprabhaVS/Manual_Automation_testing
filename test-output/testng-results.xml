@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-01T15:29:33 IST" name="Suite" finished-at="2025-11-01T15:30:02 IST" duration-ms="28600">
+    <groups>
+    </groups>
+    <test started-at="2025-11-01T15:29:33 IST" name="Test" finished-at="2025-11-01T15:30:02 IST" duration-ms="28600">
+      <class name="TestClasses.HomeTest">
+        <test-method signature="verifyImageandLinks()[pri:2, instance:TestClasses.HomeTest@4b21844c]" started-at="2025-11-01T15:29:33 IST" name="verifyImageandLinks" finished-at="2025-11-01T15:29:36 IST" depends-on-methods="TestClasses.LoginDisplayTest.loginApplication" duration-ms="3033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyImageandLinks -->
+        <test-method signature="verifySearchBoxPlaceholder()[pri:3, instance:TestClasses.HomeTest@4b21844c]" started-at="2025-11-01T15:29:36 IST" name="verifySearchBoxPlaceholder" finished-at="2025-11-01T15:29:36 IST" depends-on-methods="TestClasses.HomeTest.verifyImageandLinks" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchBoxPlaceholder -->
+        <test-method signature="verifyPageTitle()[pri:4, instance:TestClasses.HomeTest@4b21844c]" started-at="2025-11-01T15:29:36 IST" name="verifyPageTitle" finished-at="2025-11-01T15:29:36 IST" depends-on-methods="TestClasses.HomeTest.verifyImageandLinks" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyUrlContainsHttps()[pri:5, instance:TestClasses.HomeTest@4b21844c]" started-at="2025-11-01T15:29:36 IST" name="verifyUrlContainsHttps" finished-at="2025-11-01T15:29:36 IST" depends-on-methods="TestClasses.HomeTest.verifyImageandLinks" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUrlContainsHttps -->
+      </class> <!-- TestClasses.HomeTest -->
+      <class name="TestClasses.CartValidationTest">
+        <test-method signature="cartitems()[pri:8, instance:TestClasses.CartValidationTest@5e77f0f4]" started-at="2025-11-01T15:29:55 IST" name="cartitems" finished-at="2025-11-01T15:30:02 IST" depends-on-methods="TestClasses.CartTest.AddtoCart" duration-ms="6842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartitems -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestClasses.CartValidationTest@5e77f0f4]" started-at="2025-11-01T15:30:02 IST" name="closeBrowser" finished-at="2025-11-01T15:30:02 IST" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestClasses.CartValidationTest -->
+      <class name="TestClasses.CartTest">
+        <test-method signature="AddtoCart()[pri:7, instance:TestClasses.CartTest@138fe6ec]" started-at="2025-11-01T15:29:39 IST" name="AddtoCart" finished-at="2025-11-01T15:29:55 IST" depends-on-methods="TestClasses.LoginTest.verifyLoginPage" duration-ms="15787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddtoCart -->
+      </class> <!-- TestClasses.CartTest -->
+      <class name="TestClasses.LoginTest">
+        <test-method signature="verifyLoginPage()[pri:6, instance:TestClasses.LoginTest@1b28f282]" started-at="2025-11-01T15:29:36 IST" name="verifyLoginPage" finished-at="2025-11-01T15:29:39 IST" depends-on-methods="TestClasses.HomeTest.verifyUrlContainsHttps" duration-ms="2409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPage -->
+      </class> <!-- TestClasses.LoginTest -->
+      <class name="TestClasses.LoginDisplayTest">
+        <test-method is-config="true" signature="openBrowser()[pri:0, instance:TestClasses.LoginDisplayTest@72b16078]" started-at="2025-11-01T15:29:33 IST" name="openBrowser" finished-at="2025-11-01T15:29:33 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="loginApplication()[pri:1, instance:TestClasses.LoginDisplayTest@72b16078]" started-at="2025-11-01T15:29:33 IST" name="loginApplication" finished-at="2025-11-01T15:29:33 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginApplication -->
+      </class> <!-- TestClasses.LoginDisplayTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
